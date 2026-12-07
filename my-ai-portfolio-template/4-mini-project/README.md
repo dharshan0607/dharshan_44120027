@@ -1,2 +1,7 @@
 # 4-mini-project
-Add your files here. Delete this note when you add your first file.
+
+demo
+
+https://github.com/user-attachments/assets/04f66a4e-7b26-4a97-97bd-9f78f2b1c86c
+
+
